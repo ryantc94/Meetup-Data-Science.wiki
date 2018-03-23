@@ -1,2 +1,2 @@
-Drew Conway Definition of Data Science
+Drew Conway Definition of Data Science  
 Steven Geringer Definition of Data Science
